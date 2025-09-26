@@ -375,7 +375,11 @@ const HomePage = () => {
         variants={containerVariants}
         className="py-20 bg-gradient-to-br from-[#50207A] to-[#838CE5] relative overflow-hidden"
       >
-        <div className="absolute inset-0 bg-[url('data:image/svg+xml;utf8,<svg width=\"60\" height=\"60\" viewBox=\"0 0 60 60\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" fill-rule=\"evenodd\"><g fill=\"%23ffffff\" fill-opacity=\"0.1\"><circle cx=\"30\" cy=\"30\" r=\"4\"/></g></g></svg>')] opacity-30" />
+        <div className="absolute inset-0 opacity-30">
+          <div className="absolute top-0 left-0 w-32 h-32 bg-white/10 rounded-full"></div>
+          <div className="absolute top-1/4 right-1/4 w-24 h-24 bg-white/5 rounded-full"></div>
+          <div className="absolute bottom-1/4 left-1/3 w-20 h-20 bg-white/10 rounded-full"></div>
+        </div>
         
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div variants={itemVariants} className="space-y-8">
